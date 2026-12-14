@@ -1128,7 +1128,6 @@ function App() {
       <Hero products={products} banner={banner} />
       <AffiliateNotice />
       <BuscaProdutos products={products} loading={loading} />
-      <CountdownBanner />
       <Promocoes products={products} loading={loading} />
       <MaisVendidos products={products} loading={loading} />
       <Categorias products={products} loading={loading} />
